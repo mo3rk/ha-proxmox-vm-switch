@@ -1,0 +1,11 @@
+{
+  "domain": "proxmox_vm_switch",
+  "name": "Proxmox VM Switch",
+  "codeowners": ["@mo3rk"],
+  "config_flow": true,
+  "documentation": "https://github.com/mo3rk/ha-proxmox-vm-switch",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/mo3rk/ha-proxmox-vm-switch/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
